@@ -1,0 +1,397 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="n9uN-3W4Sv3wvYBx4ixF">
+    <mxGraphModel dx="2084" dy="1268" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-1" value="User" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="150" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-2" value="Tourguide " style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="275" y="20" width="150" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-4" value="Package" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="530" y="20" width="149" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-5" value="Gallery" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="20" width="183" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-6" value="Cart" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="780" y="20" width="150" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-7" value="Database" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="20" width="150" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-8" value="Signup" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="237" y="239" />
+            </Array>
+            <mxPoint x="94.18181818181802" y="239" as="sourcePoint" />
+            <mxPoint x="349" y="239" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-9" value="signup()" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="528" y="278" />
+            </Array>
+            <mxPoint x="349.181818181818" y="278" as="sourcePoint" />
+            <mxPoint x="1604" y="278" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-11" value="userCreated" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1604" y="319" as="sourcePoint" />
+            <mxPoint x="349.181818181818" y="318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-13" value="Show Login Screen" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="361" />
+            </Array>
+            <mxPoint x="349" y="361" as="sourcePoint" />
+            <mxPoint x="94.18181818181802" y="361" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-14" value="Enter credentials" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="400" />
+            </Array>
+            <mxPoint x="94.18181818181802" y="400" as="sourcePoint" />
+            <mxPoint x="349" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-15" value="validateUser()" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="528" y="437" />
+            </Array>
+            <mxPoint x="349.181818181818" y="437" as="sourcePoint" />
+            <mxPoint x="1604" y="437" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-19" value="loginSuccess" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="477" />
+              <mxPoint x="531" y="768" />
+            </Array>
+            <mxPoint x="1604" y="477" as="sourcePoint" />
+            <mxPoint x="349" y="477" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-21" value="View Packages" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="493" y="677" />
+            </Array>
+            <mxPoint x="350.20000000000005" y="677" as="sourcePoint" />
+            <mxPoint x="603.5" y="677" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-23" value="fetchPackages()" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1201.86" y="720" />
+            </Array>
+            <mxPoint x="605.1377777777783" y="720" as="sourcePoint" />
+            <mxPoint x="1577.86" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-24" value="packagesList" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="758" />
+            </Array>
+            <mxPoint x="1604" y="758" as="sourcePoint" />
+            <mxPoint x="603.8333333333335" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-42" value="1. Customer Sequence" style="fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;shadow=1;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="117" width="1620" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-43" value="2. Package Booking Sequence" style="fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;shadow=1;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="519" width="1620" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-44" value="4. Send query " style="fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;shadow=1;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="1240" width="1620" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-45" value="Quries " style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;strokeWidth=2;shadow=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1290" y="20" width="183" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-52" value="Add to cart" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="722.8" y="841" />
+            </Array>
+            <mxPoint x="603.8333333333335" y="841" as="sourcePoint" />
+            <mxPoint x="854.0000000000005" y="841" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-53" value="Checkout()" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1206.7222222222217" y="878" />
+            </Array>
+            <mxPoint x="853.5" y="878" as="sourcePoint" />
+            <mxPoint x="1603.999999999999" y="878" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-54" value="Package booked" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1216.1666666666665" y="920" />
+            </Array>
+            <mxPoint x="1600.1666666666665" y="920" as="sourcePoint" />
+            <mxPoint x="600" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-55" value="3. Rate/Upload Gallery" style="fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;shadow=1;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="960" width="1620" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-56" value="Rate" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="468.96666666666647" y="1140" />
+            </Array>
+            <mxPoint x="350" y="1140" as="sourcePoint" />
+            <mxPoint x="600.166666666667" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-57" value="Upload to DB" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1" source="uwO_c-RB_jQ1mvNgNpTh-5" target="uwO_c-RB_jQ1mvNgNpTh-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1218.9666666666665" y="1160" />
+            </Array>
+            <mxPoint x="1100" y="1160" as="sourcePoint" />
+            <mxPoint x="1350.166666666667" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-58" value="View uploads" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1217.1666666666665" y="1200" />
+            </Array>
+            <mxPoint x="1601.1666666666665" y="1200" as="sourcePoint" />
+            <mxPoint x="350" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-59" value="Request query " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="468.96666666666647" y="1320" />
+            </Array>
+            <mxPoint x="350" y="1320" as="sourcePoint" />
+            <mxPoint x="1091" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-60" value="Submit" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1380.06" y="1360" />
+            </Array>
+            <mxPoint x="1380.0044444444445" y="1360" as="sourcePoint" />
+            <mxPoint x="1590" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-61" value="Submit successfully " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1" target="uwO_c-RB_jQ1mvNgNpTh-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="591" y="1400" />
+              <mxPoint x="552" y="1691" />
+            </Array>
+            <mxPoint x="1597" y="1400" as="sourcePoint" />
+            <mxPoint x="370" y="1400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-62" value=" AdminSequence" style="fillColor=light-dark(#ffe2e0, #512d2b);strokeColor=#b85450;strokeWidth=2;shadow=1;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="1440" width="1620" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-63" value="Enter credentials" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260.818181818182" y="1559" />
+            </Array>
+            <mxPoint x="95" y="1559" as="sourcePoint" />
+            <mxPoint x="349.818181818182" y="1559" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-64" value="validateUser()" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="529" y="1599" />
+            </Array>
+            <mxPoint x="350.181818181818" y="1599" as="sourcePoint" />
+            <mxPoint x="1605" y="1599" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-65" value="loginSuccess" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="571" y="1639" />
+              <mxPoint x="532" y="1930" />
+            </Array>
+            <mxPoint x="1605" y="1639" as="sourcePoint" />
+            <mxPoint x="350" y="1639" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-66" value="Create package" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492.79999999999995" y="1719" />
+            </Array>
+            <mxPoint x="350" y="1719" as="sourcePoint" />
+            <mxPoint x="603.3" y="1719" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-67" value="Save to DB" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752.8" y="1739" />
+            </Array>
+            <mxPoint x="603.5" y="1739" as="sourcePoint" />
+            <mxPoint x="1604" y="1739" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-68" value="Edit package" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492.79999999999995" y="1799" />
+            </Array>
+            <mxPoint x="350" y="1799" as="sourcePoint" />
+            <mxPoint x="603.3" y="1799" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-69" value="delete package" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492.79999999999995" y="1879" />
+            </Array>
+            <mxPoint x="350" y="1879" as="sourcePoint" />
+            <mxPoint x="603.3" y="1879" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-71" value="Saved successfully " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="721" y="1769" />
+              <mxPoint x="682" y="2060" />
+            </Array>
+            <mxPoint x="1604" y="1769" as="sourcePoint" />
+            <mxPoint x="603.5" y="1769" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-72" value="Fetch package " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754.8" y="1829" />
+            </Array>
+            <mxPoint x="606" y="1829" as="sourcePoint" />
+            <mxPoint x="1606" y="1829" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-73" value="fetched successfully " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="1859" />
+              <mxPoint x="684" y="2150" />
+            </Array>
+            <mxPoint x="1606" y="1859" as="sourcePoint" />
+            <mxPoint x="606" y="1859" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-74" value="Request DB" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752.8" y="1899" />
+            </Array>
+            <mxPoint x="604" y="1899" as="sourcePoint" />
+            <mxPoint x="1604" y="1899" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-75" value="Delete successfully " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="721" y="1929" />
+              <mxPoint x="682" y="2220" />
+            </Array>
+            <mxPoint x="1604" y="1929" as="sourcePoint" />
+            <mxPoint x="604" y="1929" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-76" value="View quries " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492.79999999999995" y="1999" />
+            </Array>
+            <mxPoint x="350" y="1999" as="sourcePoint" />
+            <mxPoint x="603.3" y="1999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-77" value="Fetch quries" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754.8" y="2015" />
+            </Array>
+            <mxPoint x="606" y="2015" as="sourcePoint" />
+            <mxPoint x="1606" y="2015" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-78" value="Update status " style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="717" y="2049" />
+              <mxPoint x="678" y="2340" />
+            </Array>
+            <mxPoint x="1600" y="2049" as="sourcePoint" />
+            <mxPoint x="603.5" y="2049" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-79" value="Customer bookings" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;strokeWidth=2;shadow=1;fontSize=22;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492.79999999999995" y="2108" />
+            </Array>
+            <mxPoint x="350" y="2108" as="sourcePoint" />
+            <mxPoint x="1604" y="2108" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-80" value="Update booking status" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="2146" />
+              <mxPoint x="684" y="2437" />
+            </Array>
+            <mxPoint x="1606" y="2146" as="sourcePoint" />
+            <mxPoint x="349" y="2146" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-81" value="Logout" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255.81818181818198" y="1420" />
+            </Array>
+            <mxPoint x="354.818181818182" y="1420" as="sourcePoint" />
+            <mxPoint x="100" y="1420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-82" value="Logout" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=open;strokeWidth=2;shadow=1;fontSize=22;endFill=0;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="245.81818181818198" y="2198" />
+            </Array>
+            <mxPoint x="344.818181818182" y="2198" as="sourcePoint" />
+            <mxPoint x="90" y="2198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uwO_c-RB_jQ1mvNgNpTh-83" value="Database&amp;nbsp;" style="shape=datastore;whiteSpace=wrap;html=1;fontSize=26;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1530" y="10" width="150" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
